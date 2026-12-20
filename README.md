@@ -25,8 +25,8 @@ The ring sweeps clockwise from 7 o’clock at 0% through noon at 50% to 5 o’cl
 | Tap the clock | Timer |
 | Tap the date, heart rate, steps, weather or battery | Corresponding watch app, where supported |
 | Tap the print ring or printer panel | U1 Monitor |
-| Swipe left from the camera | Progress, estimated time left, layers, nozzle, bed and cavity temperatures |
-| Swipe right from the camera | Printer settings |
+| Swipe from right to left on the camera screen | Progress, estimated time left, layers, nozzle, bed and cavity temperatures |
+| Swipe from left to right on the camera screen | Printer settings |
 
 The monitor reads Moonraker over local Wi-Fi. It sends no print control commands. The camera refreshes JPEG snapshots while open. Missing sensor values appear as dashes.
 
