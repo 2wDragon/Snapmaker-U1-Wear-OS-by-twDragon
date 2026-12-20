@@ -30,12 +30,9 @@ The ring sweeps clockwise from 7 o’clock at 0% through noon at 50% to 5 o’cl
 
 The monitor reads Moonraker over local Wi-Fi. It sends no print control commands. The camera refreshes JPEG snapshots while open. Missing sensor values appear as dashes.
 
-<details>
-<summary>Watch the full feature walkthrough</summary>
+## Feature walkthrough
 
 ![Simulated watch settings, shortcuts and alerts](walkthrough.gif)
-
-</details>
 
 The images and animations use simulated readings. Both Google Play builds were also tested with a physical Wear OS watch and a Snapmaker U1.
 
@@ -54,7 +51,7 @@ Install both debug APKs on a development watch. Debug builds and Google Play bui
 
 ## Feedback and license
 
-Please open an issue with your Wear OS version and steps to reproduce the problem. Remove private addresses, camera images and personal data from screenshots.
+Please [open an issue](https://github.com/2wDragon/Snapmaker-U1-Wear-OS-by-twDragon/issues) with your Wear OS version and steps to reproduce the problem. Remove private addresses, camera images and personal data from screenshots.
 
 Original code is available under the [MIT License](LICENSE). DSEG7 Classic Bold and Nunito retain their respective [DSEG](DSEG-LICENSE.txt) and [Nunito](nunito_license.txt) licenses.
 
