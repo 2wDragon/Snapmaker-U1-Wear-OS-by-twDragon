@@ -32,6 +32,8 @@ The monitor reads Moonraker over local Wi-Fi. It sends no print control commands
 
 ## Feature walkthrough
 
+[English walkthrough](walkthrough.gif) · [מדריך בעברית](walkthrough-he.gif)
+
 ![Simulated watch settings, shortcuts and alerts](walkthrough.gif)
 
 The images and animations use simulated readings. Both Google Play builds were also tested with a physical Wear OS watch and a Snapmaker U1.
