@@ -32,7 +32,9 @@ The monitor reads Moonraker over local Wi-Fi. It sends no print control commands
 
 ## Feature walkthrough
 
-[English walkthrough](walkthrough.gif) · [מדריך בעברית](walkthrough-he.gif)
+[Watch the narrated walkthrough in English (2:02, MP4)](https://2wdragon.github.io/Snapmaker-U1-Wear-OS-by-twDragon/walkthrough-en.mp4)
+
+[English GIF](walkthrough.gif) · [מדריך בעברית](walkthrough-he.gif)
 
 ![Simulated watch settings, shortcuts and alerts](walkthrough.gif)
 
