@@ -30,6 +30,16 @@ The ring sweeps clockwise from 7 o’clock at 0% through noon at 50% to 5 o’cl
 
 The monitor reads Moonraker over local Wi-Fi. It sends no print control commands. The camera refreshes JPEG snapshots while open. Missing sensor values appear as dashes.
 
+## U1 Monitor 0.2
+
+During calibration the monitor shows **Preparing** and the slicer's estimated print duration. Once printing starts, the screen shows estimated time left. A dash means the monitor does not have enough information yet.
+
+When you open the monitor, it checks a small [version file](https://2wdragon.github.io/Snapmaker-U1-Wear-OS-by-twDragon/monitor-version.txt) on GitHub Pages. **Update** opens Google Play on the watch. **Later** postpones the reminder for that version for 24 hours. **Check for updates** in settings checks immediately. The printer still works offline on your local network.
+
+Version 0.1 has no built-in reminder. For the first update, use the Play Store on your watch or enable automatic updates. Availability depends on Google Play rollout and your testing account.
+
+[Privacy policy](https://2wdragon.github.io/Snapmaker-U1-Wear-OS-by-twDragon/privacy.html)
+
 ## Feature walkthrough
 
 [Watch the narrated walkthrough in English (2:02, MP4)](https://2wdragon.github.io/Snapmaker-U1-Wear-OS-by-twDragon/walkthrough-en.mp4)
