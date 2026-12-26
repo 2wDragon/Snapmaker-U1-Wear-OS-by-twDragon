@@ -30,6 +30,12 @@ The ring sweeps clockwise from 7 o’clock at 0% through noon at 50% to 5 o’cl
 
 The monitor reads Moonraker over local Wi-Fi. It sends no print control commands. The camera refreshes JPEG snapshots while open. Missing sensor values appear as dashes.
 
+## U1 Monitor 0.2.1 · build 4
+
+The status screen, background monitor and watch face now share the latest printer reading. Opening print details requests a dial refresh when progress changes, even with printer alerts off. A delayed response cannot overwrite a newer sample. If a query fails, the dial provider can reuse a reading up to 90 seconds old.
+
+For frequent background updates, enable printer alerts. Wear OS controls when the dial redraws. With alerts off and the monitor closed, progress can lag by several minutes. The watch face stays at 0.1.2. Google Play availability depends on the closed-test rollout.
+
 ## U1 Monitor 0.2
 
 During calibration the monitor shows **Preparing** and the slicer's estimated print duration. Once printing starts, the screen shows estimated time left. A dash means the monitor does not have enough information yet.
@@ -42,13 +48,15 @@ Version 0.1 has no built-in reminder. For the first update, use the Play Store o
 
 ## Feature walkthrough
 
-[Watch the narrated walkthrough in English (2:02, MP4)](https://2wdragon.github.io/Snapmaker-U1-Wear-OS-by-twDragon/walkthrough-en.mp4)
+[Watch the narrated walkthrough in English (2:23, MP4)](https://2wdragon.github.io/Snapmaker-U1-Wear-OS-by-twDragon/walkthrough-en.mp4)
+
+[Hebrew video with music (2:23, MP4)](walkthrough-he.mp4)
 
 [English GIF](walkthrough.gif) · [מדריך בעברית](walkthrough-he.gif)
 
 ![Simulated watch settings, shortcuts and alerts](walkthrough.gif)
 
-The images and animations use simulated readings. Both Google Play builds were also tested with a physical Wear OS watch and a Snapmaker U1.
+The images and animations use simulated readings. The walkthroughs show Watch Face 0.1.2 and Monitor 0.2. The 0.2.1 changes affect refresh behavior.
 
 ## Alerts
 
